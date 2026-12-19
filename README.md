@@ -20,6 +20,15 @@ my input files are not included in this repository.
                 solution (both parts)
             </a></td>
         </tr>
+        <tr>
+            <td>Day 2</td>
+            <td><a href="https://adventofcode.com/2026/day/2">
+                problem description
+            </a></td>
+            <td><a href="./2/2.1.rkt">
+                solution (part 1)
+            </a></td>
+        </tr>
     </tbody>
 </table>
 
