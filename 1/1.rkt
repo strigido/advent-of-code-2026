@@ -1,10 +1,12 @@
 #lang racket
 
-; TASK:
-; (PART 1)
-; Multiply the three most common IDs in the list.
-; (PART 2)
-; Multiply the three least common IDs in the list.
+#|
+TASK:
+(PART 1)
+Multiply the three most common IDs in the list.
+(PART 2)
+Multiply the three least common IDs in the list.
+|#
 
 
 ; SORT IDS BY FREQUENCY
