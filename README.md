@@ -9,3 +9,18 @@ In accordance with the
 [AoC FAQ page](https://adventofcode.com/2026/about#faq_copying),
 my input files are not included in this repository.
 
+<table>
+    <tbody>
+        <tr>
+            <td>Day 1</td>
+            <td><a href="https://adventofcode.com/2026/day/1">
+                problem description
+            </a></td>
+            <td colspan="2"><a href="./1/1.rkt">
+                solution (both parts)
+            </a></td>
+        </tr>
+    </tbody>
+</table>
+
+
