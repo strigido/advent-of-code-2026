@@ -19,9 +19,13 @@ The program tells it which waypoint it should move to next.
     (values waypoint i)))
 
 (define (distance-to-move curr-position next-waypoint)
-  (define result
-    (modulo (+ (- (hash-ref waypoint-to-index next-waypoint) (modulo curr-position 6)) 6) 6))
-  (if (= result 0) 6 result))
+  (let ([curr-index (modulo curr-position 6)]
+        [next-index (hash-ref waypoint-to-index next-waypoint)])
+    (define distance
+      (modulo (+ (- next-index curr-index) 6) 6))
+    (if (= distance 0)
+        6
+        distance)))
 
 (define total-distance-traveled
   (for/fold ([position 0]) ([next-waypoint program])
