@@ -29,8 +29,8 @@ Tiles with trees are marked with `#`, empty tiles are represented with `.`.
 (define (rowcol->idx row-idx col-idx)
   (+ col-idx (* row-idx row-count)))
 
-(define (grid-ref vec row-idx col-idx)
-  (vector-ref vec (rowcol->idx row-idx col-idx)))
+(define (grid-ref row-idx col-idx)
+  (vector-ref map-vector (rowcol->idx row-idx col-idx)))
 
 
 ; COUNT THE SQUARES WITH TREES IN THE CORNERS
@@ -38,10 +38,10 @@ Tiles with trees are marked with `#`, empty tiles are represented with `.`.
 (define (is-valid-square? row-idx col-idx size)
   (define offset (sub1 size))
   (and
-   (equal? 'tree (grid-ref map-vector row-idx col-idx))
-   (equal? 'tree (grid-ref map-vector (+ row-idx offset) col-idx))
-   (equal? 'tree (grid-ref map-vector row-idx (+ col-idx offset)))
-   (equal? 'tree (grid-ref map-vector (+ row-idx offset) (+ col-idx offset)))))
+   (equal? 'tree (grid-ref row-idx col-idx))
+   (equal? 'tree (grid-ref (+ row-idx offset) col-idx))
+   (equal? 'tree (grid-ref row-idx (+ col-idx offset)))
+   (equal? 'tree (grid-ref (+ row-idx offset) (+ col-idx offset)))))
 
 (define square-count
   (for/fold ([count 0]) ([row-idx row-count])
