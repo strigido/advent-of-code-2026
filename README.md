@@ -17,7 +17,7 @@ my input files are not included in this repository.
             <td><a href="https://adventofcode.com/2026/day/1">
                 problem description
             </a></td>
-            <td colspan="2"><a href="./1/1.rkt">
+            <td colspan="2" align="center"><a href="./1/1.rkt">
                 solution (both parts)
             </a></td>
         </tr>
