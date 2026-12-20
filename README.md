@@ -33,6 +33,15 @@ my input files are not included in this repository.
                 solution (part 2)
             </a></td>
         </tr>
+        <tr>
+            <td>Day 3</td>
+            <td><a href="https://adventofcode.com/2026/day/3">
+                problem description
+            </a></td>
+            <td><a href="./3/3.1.rkt">
+                solution (part 1)
+            </a></td>
+        </tr>
     </tbody>
 </table>
 
