@@ -2,7 +2,8 @@
 
 These are my solutions to the
 [Advent of Code 2026](https://adventofcode.com/2026) problems.
-I decided to use AoC 2026 to explore the programming language Racket.
+I decided to use AoC 2026 to explore the programming language
+[Racket](https://racket-lang.org/).
 If you want to run a script yourself, place your input file
 (named `input`) in the same folder as the script.
 In accordance with the
