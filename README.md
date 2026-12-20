@@ -10,7 +10,7 @@ In accordance with the
 [AoC FAQ page](https://adventofcode.com/2026/about#faq_copying),
 my input files are not included in this repository.
 
-<table>
+<table align="center">
     <tbody>
         <tr>
             <td>Day 1</td>
