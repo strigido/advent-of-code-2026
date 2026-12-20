@@ -29,6 +29,9 @@ my input files are not included in this repository.
             <td><a href="./2/2.1.rkt">
                 solution (part 1)
             </a></td>
+            <td><a href="./2/2.2.rkt">
+                solution (part 2)
+            </a></td>
         </tr>
     </tbody>
 </table>
