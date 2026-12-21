@@ -44,22 +44,15 @@ Tiles with trees are marked with `#`, empty tiles are represented with `.`.
    (equal? 'tree (grid-ref (+ row-idx offset) (+ col-idx offset)))))
 
 (define square-count
-  (for/fold ([count 0]) ([row-idx row-count])
-    (+ count
-       (for/fold ([count 0]) ([col-idx col-count])
-         ; looping through each tile
-         (+ count
-            (for/fold ([count 0])
-                      ([size (in-range
-                              2
-                              (add1
-                               (min
-                                (- row-count row-idx)
-                                (- col-count col-idx))))])
-              (+ count
-                 (if (is-valid-square? row-idx col-idx size)
-                     1
-                     0))))))))
+  (for/sum ([row-idx row-count])
+    (for/sum ([col-idx col-count])
+      (for/sum ([size (in-range
+                      2
+                      (add1
+                       (min
+                        (- row-count row-idx)
+                        (- col-count col-idx))))])
+        (if (is-valid-square? row-idx col-idx size) 1 0)))))
 
 
 ; PRINT THE RESULT
