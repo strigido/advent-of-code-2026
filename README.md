@@ -42,6 +42,60 @@ my input files are not included in this repository.
                 solution (part 1)
             </a></td>
         </tr>
+        <tr>
+            <td>Day 4</td>
+            <td><a href="https://adventofcode.com/2026/day/4">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 5</td>
+            <td><a href="https://adventofcode.com/2026/day/5">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 6</td>
+            <td><a href="https://adventofcode.com/2026/day/6">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 7</td>
+            <td><a href="https://adventofcode.com/2026/day/7">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 8</td>
+            <td><a href="https://adventofcode.com/2026/day/8">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 9</td>
+            <td><a href="https://adventofcode.com/2026/day/9">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 10</td>
+            <td><a href="https://adventofcode.com/2026/day/10">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 11</td>
+            <td><a href="https://adventofcode.com/2026/day/11">
+                problem description
+            </a></td>
+        </tr>
+        <tr>
+            <td>Day 12</td>
+            <td><a href="https://adventofcode.com/2026/day/12">
+                problem description
+            </a></td>
+        </tr>
     </tbody>
 </table>
 
