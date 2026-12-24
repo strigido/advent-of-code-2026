@@ -53,6 +53,9 @@ my input files are not included in this repository.
             <td><a href="https://adventofcode.com/2026/day/5">
                 problem description
             </a></td>
+            <td><a href="./5/5.1.rkt">
+                solution (part 1)
+            </a></td>
         </tr>
         <tr>
             <td>Day 6</td>
