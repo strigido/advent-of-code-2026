@@ -11,92 +11,98 @@ In accordance with the
 my input files are not included in this repository.
 
 <table align="center">
+    <thead>
+        <tr>
+            <th align="center">Day</th>
+            <th align="center">Problem</th>
+            <th align="center" colspan="2">Solution</th>
+        </tr>
     <tbody>
         <tr>
-            <td>Day 1</td>
+            <td align="right">1</td>
             <td><a href="https://adventofcode.com/2026/day/1">
-                problem description
+                description
             </a></td>
             <td colspan="2" align="center"><a href="./1/1.rkt">
-                solution (both parts)
+                both parts
             </a></td>
         </tr>
         <tr>
-            <td>Day 2</td>
+            <td align="right">2</td>
             <td><a href="https://adventofcode.com/2026/day/2">
-                problem description
+                description
             </a></td>
             <td><a href="./2/2.1.rkt">
-                solution (part 1)
+                part 1
             </a></td>
             <td><a href="./2/2.2.rkt">
-                solution (part 2)
+                part 2
             </a></td>
         </tr>
         <tr>
-            <td>Day 3</td>
+            <td align="right">3</td>
             <td><a href="https://adventofcode.com/2026/day/3">
-                problem description
+                description
             </a></td>
             <td><a href="./3/3.1.rkt">
-                solution (part 1)
+                part 1
             </a></td>
         </tr>
         <tr>
-            <td>Day 4</td>
+            <td align="right">4</td>
             <td><a href="https://adventofcode.com/2026/day/4">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 5</td>
+            <td align="right">5</td>
             <td><a href="https://adventofcode.com/2026/day/5">
-                problem description
+                description
             </a></td>
             <td><a href="./5/5.1.rkt">
-                solution (part 1)
+                part 1
             </a></td>
         </tr>
         <tr>
-            <td>Day 6</td>
+            <td align="right">6</td>
             <td><a href="https://adventofcode.com/2026/day/6">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 7</td>
+            <td align="right">7</td>
             <td><a href="https://adventofcode.com/2026/day/7">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 8</td>
+            <td align="right">8</td>
             <td><a href="https://adventofcode.com/2026/day/8">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 9</td>
+            <td align="right">9</td>
             <td><a href="https://adventofcode.com/2026/day/9">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 10</td>
+            <td align="right">10</td>
             <td><a href="https://adventofcode.com/2026/day/10">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 11</td>
+            <td align="right">11</td>
             <td><a href="https://adventofcode.com/2026/day/11">
-                problem description
+                description
             </a></td>
         </tr>
         <tr>
-            <td>Day 12</td>
+            <td align="right">12</td>
             <td><a href="https://adventofcode.com/2026/day/12">
-                problem description
+                description
             </a></td>
         </tr>
     </tbody>
