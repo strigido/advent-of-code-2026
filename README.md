@@ -62,6 +62,9 @@ my input files are not included in this repository.
             <td><a href="./5/5.1.rkt">
                 part 1
             </a></td>
+            <td><a href="./5/5.2.rkt">
+                part 2
+            </a></td>
         </tr>
         <tr>
             <td align="right">6</td>
